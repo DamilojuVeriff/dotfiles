@@ -143,3 +143,5 @@ yarn() { __load_nvm && yarn "$@"; }
 
 # development-setup update check (only if the repo is cloned; override path with DEVSETUP_DIR)
 [ -f "${DEVSETUP_DIR:-$HOME/Code/development-setup}/scripts/devsetup-update-check.sh" ] && case $- in *i*) bash "${DEVSETUP_DIR:-$HOME/Code/development-setup}/scripts/devsetup-update-check.sh" ;; esac
+
+. "$HOME/.config/laravel-cli/env.sh"
